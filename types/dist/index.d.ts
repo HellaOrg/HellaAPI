@@ -5083,6 +5083,7 @@ export declare const GachaPoolZod: z.ZodObject<{
 export declare const GameEventZod: z.ZodObject<{
     id: z.ZodString;
     type: z.ZodEnum<{
+        ACT_FOOTBALL: "ACT_FOOTBALL";
         APRIL_FOOL: "APRIL_FOOL";
         ARCADE: "ARCADE";
         AUTOCHESS_SEASON: "AUTOCHESS_SEASON";
