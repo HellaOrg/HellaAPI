@@ -152,7 +152,7 @@ Requests that return very large amounts of data may take a long time. By excludi
 | [/base](https://awedtan.ca/api/base)                                         | RIIC base skills           | Base skill ID                 | `Base`             |
 | [/cc](https://awedtan.ca/api/cc)                                             | CC stages                  | Stage ID/name                 | `CCStageLegacy`    |
 | [/ccb](https://awedtan.ca/api/ccb)                                           | CCB seasons                | Season ID                     | `CCSeason`         |
-| [/ccb/legacy](https://awedtan.ca/api/ccb/legacy)                             | CCB legacy stages          | Stage ID/name                 | `CCStageLegacy`    |
+| [/ccb/legacy/stage](https://awedtan.ca/api/ccb/legacy/stage)                 | CCB legacy stages          | Stage ID/name                 | `CCStageLegacy`    |
 | [/ccb/stage](https://awedtan.ca/api/ccb/stage)                               | CCB stages                 | Stage ID/name                 | `CCStage`          |
 | [/define](https://awedtan.ca/api/define)                                     | In-game terms              | Term name                     | `Definition`       |
 | [/deploy](https://awedtan.ca/api/deploy)                                     | Traps/summons/equipment    | Deployable ID/name            | `Deployable`       |

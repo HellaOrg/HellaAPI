@@ -321,7 +321,7 @@
             }
         ],
         "ccbSeasons": {
-            "poo": [
+            "po": [
                 "Research Base Quarantine Zone",
                 "Area 13 Ruins",
                 "Beach Repair",
@@ -333,6 +333,13 @@
                 "Federal Prison",
                 "Beach Repair",
                 "Area 13 Ruins"
+            ],
+            "4": [
+                "Hovering Focal Point",
+                "Federal Prison",
+                "Furnace Inspection Gate",
+                "Dryreed Morass",
+                "Bewitched Boneyard"
             ]
         },
         "ccbStages": [
@@ -343,40 +350,34 @@
                 "description": "Time and again, this place has been ravaged by the flames of war and the forces of nature. But after each disaster, the reeds are able to raise their soot-covered heads once more. Will you resist to the very end like the reeds, or will you accept failure like the ashes blanketing the ground?\n<Reeds> Operators within gain Camouflage"
             },
             {
-                "levelId": "obt/crisis/v2/level_crisis_v2_01-02",
-                "location": "Yan",
-                "name": "Fortified Pass",
-                "description": "A fortified army checkpoint since ancient times, used offensively as a springboard for clearing out bandits and defensively as insurance to fall back to. Recently, a Shanhaizhong force has gathered to capture the pass for use as their base of operations. The army has no plans to let them have their way, and neither should you.\n<Yumen Catastrophe Defenses> Units placed here deal more damage to ground units and take less damage from ground units."
-            },
-            {
                 "levelId": "obt/crisis/v2/level_crisis_v2_01-03",
                 "location": "Columbia",
                 "name": "Federal Prison",
                 "description": "Home to a large number of criminals, jailbreaks are bound to happen from time to time — a chronic headache for the warden. Now, it appears that in addition to the staff in charge of supervision and punishment, a rapid response force to contain the prisoners is also needed. Listen, you can already hear the sound of metal against cell bars. It's time to get to work.\n<Imprisonment Device> Imprisons freed enemies within its effect area."
             },
             {
-                "levelId": "obt/crisis/v2/level_crisis_v2_01-04",
-                "location": "Columbia",
-                "name": "Research Base Quarantine Zone",
-                "description": "Former experimental products are wreaking havoc in Site 359's quarantine zone, along with disgruntled former Rhine Lab employees. It is time they woke up from their dream."
-            },
-            {
-                "levelId": "obt/crisis/v2/level_crisis_v2_01-05",
-                "location": "Bolívar",
-                "name": "Beach Repair",
-                "description": "Repairs are underway at the artificial beach, but disgruntled drunkards who lost their favorite drinking spot are causing trouble at the work site. Do not let them have their way."
-            },
-            {
                 "levelId": "obt/crisis/v2/level_crisis_v2_01-06",
                 "location": "Victoria",
                 "name": "Muddy Bog",
-                "description": "Ghosts leave no traces in the mud. Their malice is hidden amongst the reeds, waiting to spread like wildfire when the wind blows. "
+                "description": "Ghosts leave no traces in the mud. Their malice is hidden amongst the reeds, waiting to spread like wildfire when the wind blows."
             },
             {
-                "levelId": "obt/crisis/v2/level_crisis_v2_01-07",
-                "location": "Chernobog",
-                "name": "Area 13 Ruins",
-                "description": "One of Chernobog's central districts has been seriously contaminated by Originium. The Reunion garrison here has lost all sense of reason, indiscriminately attacking anything they see. This madness must end."
+                "levelId": "obt/crisis/v2/level_crisis_v2_04-01",
+                "location": "Columbia",
+                "name": "Hovering Focal Point",
+                "description": "The megastructure above the city has captured the attention of all. Radical ideas have long left the ground, and beneath the void, violent schemes flourish in the name of the pioneer. Every second, a new individual ambitiously aims to ascend into the sky and replace the original focal point. Amidst never-ending struggles, will the original ideal manage to survive intact?\n<Gravity Switches> Gravity Switches and Planetary Debris: Moves along a set path, blocking lanes and dealing physical damage to units they touch. Can be moved by your units in adjacent tiles."
+            },
+            {
+                "levelId": "obt/crisis/v2/level_crisis_v2_04-03",
+                "location": "Kazdel",
+                "name": "Furnace Inspection Gate",
+                "description": "The ancient battered furnace urgently needs repairs, a benchmark of Kazdel's development. But there will always be those against change, and radicals lurking in the furnace pipes leap and dash all over the place as they raid the repair crew. One must tighten their own chains to avoid falling into the furnace core.\n<Transverse Plate> Deploying Operators requires the assistance of nearby Operators."
+            },
+            {
+                "levelId": "obt/crisis/v2/level_crisis_v2_04-05",
+                "location": "Victoria",
+                "name": "Bewitched Boneyard",
+                "description": "The giant skeleton is still ravaged by traces of witchcraft, and the altar calls without rest for the blood flowing from Sarkaz wounds. The endless slaughter before our eyes is but a fleeting moment within eternity, but only by personally tasting the waves of despair and the pain of this moment can we reach that peaceful shore.\n<Bloodcalling Altar> Releases a Pulse Wave that absorbs all Blood Amber within range and converts them into Bloodborn Spawn.\n<Bomb Loading Point> Pay a DP cost to activate it, deploying an <Anti-Witchcraft Repositionable Bomb>."
             }
         ],
         "professions": {

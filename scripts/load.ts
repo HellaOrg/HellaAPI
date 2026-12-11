@@ -268,8 +268,8 @@ async function fetchData(path: string): Promise<any> {
                     await new Promise(resolve => setTimeout(resolve, 5000 * ++attempt));
                     continue;
                 }
-                throw new Error(`Failed to fetch ${path}: ${res.status} ${res.statusText}`);
             }
+            throw new Error(`Failed to fetch ${path}`);
         } catch (err) {
             attempt++;
             if (attempt >= retries) {
@@ -557,7 +557,7 @@ async function loadCCB() {
     await loadCollection(collection[1], stageArr, T.CCStageZod);
 }
 async function loadCCBLegacy() {
-    const collection = 'ccb/legacy';
+    const collection = 'ccb/legacy/stage';
     logTime(`${collection}: starting`);
 
     const ccbStages = G.gameConsts.ccbStages; // legacy, manually collected data
