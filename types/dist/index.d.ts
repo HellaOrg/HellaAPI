@@ -608,6 +608,10 @@ declare const StageDataZod: z.ZodObject<{
                     m_defined: z.ZodBoolean;
                     m_value: z.ZodNullable<z.ZodBoolean>;
                 }, z.core.$strict>>>;
+                isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                    m_defined: z.ZodBoolean;
+                    m_value: z.ZodNullable<z.ZodBoolean>;
+                }, z.core.$strict>>>;
             }, z.core.$strict>;
             applyWay: z.ZodOptional<z.ZodObject<{
                 m_defined: z.ZodBoolean;
@@ -1789,6 +1793,10 @@ export declare const CCStageLegacyZod: z.ZodObject<{
                         m_defined: z.ZodBoolean;
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
+                    isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                        m_defined: z.ZodBoolean;
+                        m_value: z.ZodNullable<z.ZodBoolean>;
+                    }, z.core.$strict>>>;
                 }, z.core.$strict>;
                 applyWay: z.ZodOptional<z.ZodObject<{
                     m_defined: z.ZodBoolean;
@@ -2364,6 +2372,7 @@ export declare const CCStageZod: z.ZodObject<{
         logoPicId: z.ZodString;
         startTime: z.ZodNumber;
         rewardEndTime: z.ZodNumber;
+        showTip: z.ZodOptional<z.ZodBoolean>;
     }, z.core.$strict>;
     levels: z.ZodObject<{
         options: z.ZodObject<{
@@ -2961,6 +2970,10 @@ export declare const CCStageZod: z.ZodObject<{
                         m_defined: z.ZodBoolean;
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
+                    isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                        m_defined: z.ZodBoolean;
+                        m_value: z.ZodNullable<z.ZodBoolean>;
+                    }, z.core.$strict>>>;
                 }, z.core.$strict>;
                 applyWay: z.ZodOptional<z.ZodObject<{
                     m_defined: z.ZodBoolean;
@@ -3538,6 +3551,7 @@ export declare const CCSeasonZod: z.ZodObject<{
             logoPicId: z.ZodString;
             startTime: z.ZodNumber;
             rewardEndTime: z.ZodNumber;
+            showTip: z.ZodOptional<z.ZodBoolean>;
         }, z.core.$strict>;
         levels: z.ZodObject<{
             options: z.ZodObject<{
@@ -4132,6 +4146,10 @@ export declare const CCSeasonZod: z.ZodObject<{
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
                         groundBoundImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                            m_defined: z.ZodBoolean;
+                            m_value: z.ZodNullable<z.ZodBoolean>;
+                        }, z.core.$strict>>>;
+                        isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
                             m_defined: z.ZodBoolean;
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
@@ -4874,6 +4892,10 @@ export declare const EnemyZod: z.ZodObject<{
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
                     groundBoundImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                        m_defined: z.ZodBoolean;
+                        m_value: z.ZodNullable<z.ZodBoolean>;
+                    }, z.core.$strict>>>;
+                    isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
                         m_defined: z.ZodBoolean;
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
@@ -6163,6 +6185,10 @@ export declare const ParadoxZod: z.ZodObject<{
                         m_defined: z.ZodBoolean;
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
+                    isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                        m_defined: z.ZodBoolean;
+                        m_value: z.ZodNullable<z.ZodBoolean>;
+                    }, z.core.$strict>>>;
                 }, z.core.$strict>;
                 applyWay: z.ZodOptional<z.ZodObject<{
                     m_defined: z.ZodBoolean;
@@ -7400,6 +7426,10 @@ export declare const RogueStageZod: z.ZodObject<{
                         m_defined: z.ZodBoolean;
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
+                    isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                        m_defined: z.ZodBoolean;
+                        m_value: z.ZodNullable<z.ZodBoolean>;
+                    }, z.core.$strict>>>;
                 }, z.core.$strict>;
                 applyWay: z.ZodOptional<z.ZodObject<{
                     m_defined: z.ZodBoolean;
@@ -8587,6 +8617,10 @@ export declare const RogueThemeZod: z.ZodObject<{
                             m_defined: z.ZodBoolean;
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
+                        isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                            m_defined: z.ZodBoolean;
+                            m_value: z.ZodNullable<z.ZodBoolean>;
+                        }, z.core.$strict>>>;
                     }, z.core.$strict>;
                     applyWay: z.ZodOptional<z.ZodObject<{
                         m_defined: z.ZodBoolean;
@@ -9755,6 +9789,10 @@ export declare const RogueThemeZod: z.ZodObject<{
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
                         groundBoundImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                            m_defined: z.ZodBoolean;
+                            m_value: z.ZodNullable<z.ZodBoolean>;
+                        }, z.core.$strict>>>;
+                        isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
                             m_defined: z.ZodBoolean;
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
@@ -11092,6 +11130,10 @@ export declare const SandboxStageZod: z.ZodObject<{
                         m_defined: z.ZodBoolean;
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
+                    isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                        m_defined: z.ZodBoolean;
+                        m_value: z.ZodNullable<z.ZodBoolean>;
+                    }, z.core.$strict>>>;
                 }, z.core.$strict>;
                 applyWay: z.ZodOptional<z.ZodObject<{
                     m_defined: z.ZodBoolean;
@@ -12376,6 +12418,10 @@ export declare const SandboxActZod: z.ZodObject<{
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
                         groundBoundImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                            m_defined: z.ZodBoolean;
+                            m_value: z.ZodNullable<z.ZodBoolean>;
+                        }, z.core.$strict>>>;
+                        isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
                             m_defined: z.ZodBoolean;
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
@@ -13695,6 +13741,10 @@ export declare const SandboxV3StageZod: z.ZodObject<{
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
                         groundBoundImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                            m_defined: z.ZodBoolean;
+                            m_value: z.ZodNullable<z.ZodBoolean>;
+                        }, z.core.$strict>>>;
+                        isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
                             m_defined: z.ZodBoolean;
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
@@ -15026,6 +15076,10 @@ export declare const SandboxV3ActZod: z.ZodObject<{
                                 m_value: z.ZodNullable<z.ZodBoolean>;
                             }, z.core.$strict>>>;
                             groundBoundImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                                m_defined: z.ZodBoolean;
+                                m_value: z.ZodNullable<z.ZodBoolean>;
+                            }, z.core.$strict>>>;
+                            isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
                                 m_defined: z.ZodBoolean;
                                 m_value: z.ZodNullable<z.ZodBoolean>;
                             }, z.core.$strict>>>;
@@ -16499,6 +16553,10 @@ export declare const StageZod: z.ZodObject<{
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
                     groundBoundImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                        m_defined: z.ZodBoolean;
+                        m_value: z.ZodNullable<z.ZodBoolean>;
+                    }, z.core.$strict>>>;
+                    isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
                         m_defined: z.ZodBoolean;
                         m_value: z.ZodNullable<z.ZodBoolean>;
                     }, z.core.$strict>>>;
@@ -19166,6 +19224,10 @@ export declare const OperatorZod: z.ZodObject<{
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;
                         groundBoundImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
+                            m_defined: z.ZodBoolean;
+                            m_value: z.ZodNullable<z.ZodBoolean>;
+                        }, z.core.$strict>>>;
+                        isolateImmune: z.ZodNullable<z.ZodOptional<z.ZodObject<{
                             m_defined: z.ZodBoolean;
                             m_value: z.ZodNullable<z.ZodBoolean>;
                         }, z.core.$strict>>>;

@@ -160,6 +160,7 @@ const EnemyAttributesZod = z.strictObject({
     attractImmune: DefinedBooleanZod.optional().nullable(),
     teleportImmune: DefinedBooleanZod.optional().nullable(),
     groundBoundImmune: DefinedBooleanZod.optional().nullable(),
+    isolateImmune: DefinedBooleanZod.optional().nullable(),
 });
 const EnemySkillsZod = z.strictObject({
     prefabKey: z.string(),
@@ -594,6 +595,7 @@ export const CCStageZod = z.strictObject({
         logoPicId: z.string(),
         startTime: z.number(),
         rewardEndTime: z.number(),
+        showTip: z.boolean().optional(),
     }),
     levels: StageDataZod,
 });
