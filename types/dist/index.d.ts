@@ -405,6 +405,7 @@ declare const StageDataZod: z.ZodObject<{
             attractImmune: z.ZodOptional<z.ZodBoolean>;
             teleportImmune: z.ZodOptional<z.ZodBoolean>;
             groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+            isolateImmune: z.ZodOptional<z.ZodBoolean>;
         }, z.core.$strict>;
         applyWay: z.ZodEnum<{
             ALL: "ALL";
@@ -1590,6 +1591,7 @@ export declare const CCStageLegacyZod: z.ZodObject<{
                 attractImmune: z.ZodOptional<z.ZodBoolean>;
                 teleportImmune: z.ZodOptional<z.ZodBoolean>;
                 groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                isolateImmune: z.ZodOptional<z.ZodBoolean>;
             }, z.core.$strict>;
             applyWay: z.ZodEnum<{
                 ALL: "ALL";
@@ -2767,6 +2769,7 @@ export declare const CCStageZod: z.ZodObject<{
                 attractImmune: z.ZodOptional<z.ZodBoolean>;
                 teleportImmune: z.ZodOptional<z.ZodBoolean>;
                 groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                isolateImmune: z.ZodOptional<z.ZodBoolean>;
             }, z.core.$strict>;
             applyWay: z.ZodEnum<{
                 ALL: "ALL";
@@ -3946,6 +3949,7 @@ export declare const CCSeasonZod: z.ZodObject<{
                     attractImmune: z.ZodOptional<z.ZodBoolean>;
                     teleportImmune: z.ZodOptional<z.ZodBoolean>;
                     groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                    isolateImmune: z.ZodOptional<z.ZodBoolean>;
                 }, z.core.$strict>;
                 applyWay: z.ZodEnum<{
                     ALL: "ALL";
@@ -5982,6 +5986,7 @@ export declare const ParadoxZod: z.ZodObject<{
                 attractImmune: z.ZodOptional<z.ZodBoolean>;
                 teleportImmune: z.ZodOptional<z.ZodBoolean>;
                 groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                isolateImmune: z.ZodOptional<z.ZodBoolean>;
             }, z.core.$strict>;
             applyWay: z.ZodEnum<{
                 ALL: "ALL";
@@ -7223,6 +7228,7 @@ export declare const RogueStageZod: z.ZodObject<{
                 attractImmune: z.ZodOptional<z.ZodBoolean>;
                 teleportImmune: z.ZodOptional<z.ZodBoolean>;
                 groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                isolateImmune: z.ZodOptional<z.ZodBoolean>;
             }, z.core.$strict>;
             applyWay: z.ZodEnum<{
                 ALL: "ALL";
@@ -8414,6 +8420,7 @@ export declare const RogueThemeZod: z.ZodObject<{
                     attractImmune: z.ZodOptional<z.ZodBoolean>;
                     teleportImmune: z.ZodOptional<z.ZodBoolean>;
                     groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                    isolateImmune: z.ZodOptional<z.ZodBoolean>;
                 }, z.core.$strict>;
                 applyWay: z.ZodEnum<{
                     ALL: "ALL";
@@ -9589,6 +9596,7 @@ export declare const RogueThemeZod: z.ZodObject<{
                     attractImmune: z.ZodOptional<z.ZodBoolean>;
                     teleportImmune: z.ZodOptional<z.ZodBoolean>;
                     groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                    isolateImmune: z.ZodOptional<z.ZodBoolean>;
                 }, z.core.$strict>;
                 applyWay: z.ZodEnum<{
                     ALL: "ALL";
@@ -10927,6 +10935,7 @@ export declare const SandboxStageZod: z.ZodObject<{
                 attractImmune: z.ZodOptional<z.ZodBoolean>;
                 teleportImmune: z.ZodOptional<z.ZodBoolean>;
                 groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                isolateImmune: z.ZodOptional<z.ZodBoolean>;
             }, z.core.$strict>;
             applyWay: z.ZodEnum<{
                 ALL: "ALL";
@@ -12218,6 +12227,7 @@ export declare const SandboxActZod: z.ZodObject<{
                     attractImmune: z.ZodOptional<z.ZodBoolean>;
                     teleportImmune: z.ZodOptional<z.ZodBoolean>;
                     groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                    isolateImmune: z.ZodOptional<z.ZodBoolean>;
                 }, z.core.$strict>;
                 applyWay: z.ZodEnum<{
                     ALL: "ALL";
@@ -13541,6 +13551,7 @@ export declare const SandboxV3StageZod: z.ZodObject<{
                     attractImmune: z.ZodOptional<z.ZodBoolean>;
                     teleportImmune: z.ZodOptional<z.ZodBoolean>;
                     groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                    isolateImmune: z.ZodOptional<z.ZodBoolean>;
                 }, z.core.$strict>;
                 applyWay: z.ZodEnum<{
                     ALL: "ALL";
@@ -14876,6 +14887,7 @@ export declare const SandboxV3ActZod: z.ZodObject<{
                         attractImmune: z.ZodOptional<z.ZodBoolean>;
                         teleportImmune: z.ZodOptional<z.ZodBoolean>;
                         groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                        isolateImmune: z.ZodOptional<z.ZodBoolean>;
                     }, z.core.$strict>;
                     applyWay: z.ZodEnum<{
                         ALL: "ALL";
@@ -15818,6 +15830,7 @@ export declare const StageZod: z.ZodObject<{
         dangerLevel: z.ZodNullable<z.ZodString>;
         dangerPoint: z.ZodNumber;
         loadingPicId: z.ZodString;
+        battleFinishLoadingPicId: z.ZodOptional<z.ZodNullable<z.ZodString>>;
         canPractice: z.ZodBoolean;
         canBattleReplay: z.ZodBoolean;
         apCost: z.ZodNumber;
@@ -16353,6 +16366,7 @@ export declare const StageZod: z.ZodObject<{
                 attractImmune: z.ZodOptional<z.ZodBoolean>;
                 teleportImmune: z.ZodOptional<z.ZodBoolean>;
                 groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                isolateImmune: z.ZodOptional<z.ZodBoolean>;
             }, z.core.$strict>;
             applyWay: z.ZodEnum<{
                 ALL: "ALL";
@@ -17233,6 +17247,7 @@ export declare const DeployableZod: z.ZodObject<{
                     attractImmune: z.ZodBoolean;
                     teleportImmune: z.ZodBoolean;
                     groundBoundImmune: z.ZodBoolean;
+                    isolateImmune: z.ZodBoolean;
                 }, z.core.$strict>;
             }, z.core.$strict>>;
             evolveCost: z.ZodNullable<z.ZodArray<z.ZodObject<{
@@ -17367,6 +17382,7 @@ export declare const DeployableZod: z.ZodObject<{
                 attractImmune: z.ZodBoolean;
                 teleportImmune: z.ZodBoolean;
                 groundBoundImmune: z.ZodBoolean;
+                isolateImmune: z.ZodBoolean;
             }, z.core.$strict>;
         }, z.core.$strict>>>;
         allSkillLvlup: z.ZodArray<z.ZodObject<{
@@ -17677,6 +17693,7 @@ export declare const OperatorZod: z.ZodObject<{
                     attractImmune: z.ZodBoolean;
                     teleportImmune: z.ZodBoolean;
                     groundBoundImmune: z.ZodBoolean;
+                    isolateImmune: z.ZodBoolean;
                 }, z.core.$strict>;
             }, z.core.$strict>>;
             evolveCost: z.ZodNullable<z.ZodArray<z.ZodObject<{
@@ -17811,6 +17828,7 @@ export declare const OperatorZod: z.ZodObject<{
                 attractImmune: z.ZodBoolean;
                 teleportImmune: z.ZodBoolean;
                 groundBoundImmune: z.ZodBoolean;
+                isolateImmune: z.ZodBoolean;
             }, z.core.$strict>;
         }, z.core.$strict>>>;
         allSkillLvlup: z.ZodArray<z.ZodObject<{
@@ -18162,6 +18180,7 @@ export declare const OperatorZod: z.ZodObject<{
                         attractImmune: z.ZodBoolean;
                         teleportImmune: z.ZodBoolean;
                         groundBoundImmune: z.ZodBoolean;
+                        isolateImmune: z.ZodBoolean;
                     }, z.core.$strict>;
                 }, z.core.$strict>>;
                 evolveCost: z.ZodNullable<z.ZodArray<z.ZodObject<{
@@ -18296,6 +18315,7 @@ export declare const OperatorZod: z.ZodObject<{
                     attractImmune: z.ZodBoolean;
                     teleportImmune: z.ZodBoolean;
                     groundBoundImmune: z.ZodBoolean;
+                    isolateImmune: z.ZodBoolean;
                 }, z.core.$strict>;
             }, z.core.$strict>>>;
             allSkillLvlup: z.ZodArray<z.ZodObject<{
@@ -19024,6 +19044,7 @@ export declare const OperatorZod: z.ZodObject<{
                     attractImmune: z.ZodOptional<z.ZodBoolean>;
                     teleportImmune: z.ZodOptional<z.ZodBoolean>;
                     groundBoundImmune: z.ZodOptional<z.ZodBoolean>;
+                    isolateImmune: z.ZodOptional<z.ZodBoolean>;
                 }, z.core.$strict>;
                 applyWay: z.ZodEnum<{
                     ALL: "ALL";

@@ -124,6 +124,7 @@ const AttributesKeyFrameZod = z.strictObject({
         attractImmune: z.boolean(),
         teleportImmune: z.boolean(),
         groundBoundImmune: z.boolean(),
+        isolateImmune: z.boolean(),
     }),
 });
 const EnemyAttributesZod = z.strictObject({
@@ -497,6 +498,7 @@ const StageDataZod = z.strictObject({
                 attractImmune: z.boolean().optional(),
                 teleportImmune: z.boolean().optional(),
                 groundBoundImmune: z.boolean().optional(),
+                isolateImmune: z.boolean().optional(),
             }),
             applyWay: z.enum(EnemyApplyWay),
             motion: z.enum(EnemyMotion),
@@ -1385,6 +1387,7 @@ export const StageZod = z.strictObject({
         dangerLevel: z.string().nullable(),
         dangerPoint: z.number(),
         loadingPicId: z.string(),
+        battleFinishLoadingPicId: z.string().nullable().optional(),
         canPractice: z.boolean(),
         canBattleReplay: z.boolean(),
         apCost: z.number(),
