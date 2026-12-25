@@ -6748,8 +6748,8 @@ export declare const RogueRelicZod: z.ZodObject<{
     id: z.ZodString;
     name: z.ZodString;
     description: z.ZodNullable<z.ZodString>;
-    usage: z.ZodString;
-    obtainApproach: z.ZodString;
+    usage: z.ZodNullable<z.ZodString>;
+    obtainApproach: z.ZodNullable<z.ZodString>;
     iconId: z.ZodString;
     itemIconGroupId: z.ZodNullable<z.ZodString>;
     type: z.ZodEnum<{
@@ -6759,6 +6759,7 @@ export declare const RogueRelicZod: z.ZodObject<{
         CHAOS: "CHAOS";
         CHAOS_LEVEL: "CHAOS_LEVEL";
         CHAOS_PURIFY: "CHAOS_PURIFY";
+        CHARACTER: "CHARACTER";
         COPPER: "COPPER";
         COPPER_BUFF: "COPPER_BUFF";
         COPPER_DRAW_NUM: "COPPER_DRAW_NUM";
@@ -6776,13 +6777,16 @@ export declare const RogueRelicZod: z.ZodObject<{
         HP: "HP";
         HPMAX: "HPMAX";
         KEY_POINT: "KEY_POINT";
+        LEGACY: "LEGACY";
         LOCKED_TREASURE: "LOCKED_TREASURE";
         MAX_WEIGHT: "MAX_WEIGHT";
+        NODE_BUOY: "NODE_BUOY";
         PILL: "PILL";
         POPULATION: "POPULATION";
         RECRUIT_TICKET: "RECRUIT_TICKET";
         RELIC: "RELIC";
         SAN_POINT: "SAN_POINT";
+        SCRAP: "SCRAP";
         SHIELD: "SHIELD";
         SPECIAL_ZONE_AP: "SPECIAL_ZONE_AP";
         SQUAD_CAPACITY: "SQUAD_CAPACITY";
@@ -10358,8 +10362,8 @@ export declare const RogueThemeZod: z.ZodObject<{
         id: z.ZodString;
         name: z.ZodString;
         description: z.ZodNullable<z.ZodString>;
-        usage: z.ZodString;
-        obtainApproach: z.ZodString;
+        usage: z.ZodNullable<z.ZodString>;
+        obtainApproach: z.ZodNullable<z.ZodString>;
         iconId: z.ZodString;
         itemIconGroupId: z.ZodNullable<z.ZodString>;
         type: z.ZodEnum<{
@@ -10369,6 +10373,7 @@ export declare const RogueThemeZod: z.ZodObject<{
             CHAOS: "CHAOS";
             CHAOS_LEVEL: "CHAOS_LEVEL";
             CHAOS_PURIFY: "CHAOS_PURIFY";
+            CHARACTER: "CHARACTER";
             COPPER: "COPPER";
             COPPER_BUFF: "COPPER_BUFF";
             COPPER_DRAW_NUM: "COPPER_DRAW_NUM";
@@ -10386,13 +10391,16 @@ export declare const RogueThemeZod: z.ZodObject<{
             HP: "HP";
             HPMAX: "HPMAX";
             KEY_POINT: "KEY_POINT";
+            LEGACY: "LEGACY";
             LOCKED_TREASURE: "LOCKED_TREASURE";
             MAX_WEIGHT: "MAX_WEIGHT";
+            NODE_BUOY: "NODE_BUOY";
             PILL: "PILL";
             POPULATION: "POPULATION";
             RECRUIT_TICKET: "RECRUIT_TICKET";
             RELIC: "RELIC";
             SAN_POINT: "SAN_POINT";
+            SCRAP: "SCRAP";
             SHIELD: "SHIELD";
             SPECIAL_ZONE_AP: "SPECIAL_ZONE_AP";
             SQUAD_CAPACITY: "SQUAD_CAPACITY";
